@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choisir son statut - Créer son entreprise en RDC</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f4f8; padding: 20px; }
+        .container { max-width: 1200px; margin: auto; background: white; border-radius: 24px; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        nav { background: #1e3a5f; border-radius: 50px; padding: 12px 20px; margin-bottom: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; padding: 8px 18px; border-radius: 30px; transition: background 0.2s; }
+        nav a:hover { background: #e67e22; }
+        h1 { font-size: 1.8rem; color: #0066b2; border-left: 5px solid #e67e22; padding-left: 15px; margin-bottom: 20px; }
+        
+        /* Section conditions personnelles */
+        .conditions-section {
+            background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+            border-radius: 24px;
+            padding: 25px;
+            margin-bottom: 35px;
+        }
+        .conditions-section h2 {
+            color: #1e3a5f;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+        }
+        .conditions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .condition-card {
+            background: white;
+            border-radius: 16px;
+            padding: 18px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-left: 4px solid #e67e22;
+        }
+        .condition-card h3 {
+            color: #0066b2;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .condition-card p {
+            color: #2c3e50;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        /* Section tableau */
+        .table-section {
+            margin: 30px 0;
+        }
+        .table-section h2 {
+            color: #1e3a5f;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+            min-width: 700px;
+        }
+        th {
+            background-color: #1e3a5f;
+            color: white;
+            padding: 12px 8px;
+            border: 1px solid #2d4a6e;
+        }
+        td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 6px;
+            text-align: center;
+            vertical-align: top;
+        }
+        tr:nth-child(even) td {
+            background-color: #f8fafc;
+        }
+        .badge-success {
+            background-color: #d1fae5;
+            color: #065f46;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            display: inline-block;
+        }
+        .badge-warning {
+            background-color: #fed7aa;
+            color: #9b2c1d;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            display: inline-block;
+        }
+        
+        /* Section conseil */
+        .conseil-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .conseil-box h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .footer-note {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+            color: #5b6e8c;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1rem;
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+            nav a { padding: 6px 12px; font-size: 0.8rem; }
+            .conditions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="page2.html">📊 Statuts</a>
+        <a href="page3.html">📋 Documents</a>
+        <a href="page4.html">🚀 Démarches</a>
+        <a href="page5.html">❓ FAQ</a>
+    </nav>
+    
+    <h1>📊 Choisir son statut juridique</h1>
+    
+    <!-- SECTION CONDITIONS PERSONNELLES (enrichie) -->
+    <div class="conditions-section">
+        <h2>✅ Conditions juridiques à remplir (quel que soit le statut)</h2>
+        <div class="conditions-grid">
+            <div class="condition-card">
+                <h3>👤 Âge</h3>
+                <p>Être âgé d'au moins <strong>18 ans</strong> (majeur) ou <strong>mineur émancipé</strong>. Les mineurs non émancipés ne peuvent pas créer d'entreprise.</p>
+            </div>
+            <div class="condition-card">
+                <h3>⚖️ Capacité juridique</h3>
+                <p>Ne pas être sous <strong>tutelle</strong> ou <strong>curatelle</strong>. Les personnes protégées par la loi ne peuvent pas exercer le commerce.</p>
+            </div>
+            <div class="condition-card">
+                <h3>🌍 Nationalité</h3>
+                <p>Congolaise ou étrangère. L'étranger doit présenter un <strong>titre de séjour</strong> ou un <strong>visa valide</strong>.</p>
+            </div>
+            <div class="condition-card">
+                <h3>📛 Nom</h3>
+                <p>Le nom du fondateur (ou des associés) sera mentionné dans les statuts ou au registre du commerce.</p>
+            </div>
+            <div class="condition-card">
+                <h3>🏠 Adresse personnelle</h3>
+                <p>Justifier de son domicile avec une <strong>facture d'électricité, d'eau</strong> ou une <strong>attestation de résidence</strong>.</p>
+            </div>
+            <div class="condition-card">
+                <h3>🏢 Adresse du siège social</h3>
+                <p>L'entreprise doit avoir une adresse officielle en RDC : <strong>bail, titre de propriété, ou domiciliation</strong>.</p>
+            </div>
+            <div class="condition-card">
+                <h3>📄 Casier judiciaire</h3>
+                <p>Un extrait de casier judiciaire (ou attestation sur l'honneur) datant de moins de <strong>75 jours</strong> est exigé.</p>
+            </div>
+            <div class="condition-card">
+                <h3>💰 Capacité financière</h3>
+                <p>Disposer des fonds nécessaires : <strong>30 USD pour l'EI, 70-80 USD pour les sociétés</strong> (frais GUCE), plus le capital social si exigé.</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SECTION TABLEAU DES FORMES JURIDIQUES -->
+    <div class="table-section">
+        <h2>📋 Tableau comparatif des formes juridiques</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Forme juridique</th>
+                        <th>Nb de personnes</th>
+                        <th>Capital minimum</th>
+                        <th>Frais GUCE</th>
+                        <th>Responsabilité</th>
+                        <th>Statuts</th>
+                        <th>Fiscalité</th>
+                        <th>Usage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>EI (Entreprise Individuelle)</strong></td>
+                        <td>1 seule</td>
+                        <td>Aucun</td>
+                        <td>30 USD</td>
+                        <td>Illimitée*</td>
+                        <td>Non requis</td>
+                        <td>Impôt sur le Revenu (IR)</td>
+                        <td><span class="badge-success">Très courante</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SNC (Société en Nom Collectif)</strong></td>
+                        <td>2 ou plus</td>
+                        <td>Aucun</td>
+                        <td>70-80 USD</td>
+                        <td>Illimitée et solidaire</td>
+                        <td>Oui</td>
+                        <td>IR</td>
+                        <td><span class="badge-warning">Rare</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SCS (Société en Commandite Simple)</strong></td>
+                        <td>2 ou plus</td>
+                        <td>Aucun</td>
+                        <td>70-80 USD</td>
+                        <td>Mixte**</td>
+                        <td>Oui</td>
+                        <td>Mixte***</td>
+                        <td><span class="badge-warning">Très rare</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SARL (Société à Responsabilité Limitée)</strong></td>
+                        <td>1 à 100</td>
+                        <td>Aucun</td>
+                        <td>70-80 USD</td>
+                        <td>Limitée</td>
+                        <td>Oui</td>
+                        <td>Impôt sur les Sociétés (IS)</td>
+                        <td><span class="badge-success">Très courante</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SAS/SASU (Société par Actions Simplifiée)</strong></td>
+                        <td>1 ou plus</td>
+                        <td>Aucun (100 USD conseillé)</td>
+                        <td>70-80 USD</td>
+                        <td>Limitée</td>
+                        <td>Oui</td>
+                        <td>IS</td>
+                        <td><span class="badge-success">Assez courante</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SA (Société Anonyme)</strong></td>
+                        <td>2 ou plus</td>
+                        <td><strong>20 000 USD</strong></td>
+                        <td>70-80 USD</td>
+                        <td>Limitée</td>
+                        <td>Oui</td>
+                        <td>IS</td>
+                        <td><span class="badge-warning">Grands projets</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Coopérative</strong></td>
+                        <td>5 ou plus</td>
+                        <td>Aucun</td>
+                        <td>Variable</td>
+                        <td>Limitée</td>
+                        <td>Oui</td>
+                        <td>Régime spécial</td>
+                        <td><span class="badge-success">Agriculture, transport</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <!-- SECTION CONSEIL PRATIQUE -->
+    <div class="conseil-box">
+        <h3>💡 Comment choisir votre statut ?</h3>
+        <p>✔ <strong>Seul et petit budget</strong> → EI (simple et rapide).</p>
+        <p>✔ <strong>Seul et vous voulez protéger vos biens</strong> → SASU.</p>
+        <p>✔ <strong>À plusieurs (2 à 100)</strong> → SARL (pas de capital minimum).</p>
+        <p>✔ <strong>Grand projet avec investisseurs</strong> → SA (20 000 USD minimum).</p>
+        <p>✔ <strong>Projet agricole ou communautaire</strong> → Coopérative.</p>
+    </div>
+    
+    <!-- LÉGENDE -->
+    <div class="footer-note">
+        💡 <strong>Comprendre le tableau :</strong><br>
+        • <strong>"Aucun"</strong> dans "Capital minimum" signifie qu'il n'y a pas de montant imposé par la loi (vous pouvez commencer avec 1 USD).<br>
+        • <strong>"Statuts"</strong> = document juridique qui décrit le fonctionnement de l'entreprise. "Non requis" pour l'EI.<br>
+        • <strong>IR</strong> = Impôt sur le Revenu (vous payez vos impôts en tant que personne).<br>
+        • <strong>IS</strong> = Impôt sur les Sociétés (c'est l'entreprise qui paye ses propres impôts).<br>
+        • * Responsabilité illimitée mais résidence principale protégée.<br>
+        • ** Commandités (gérants) = illimitée / Commanditaires (investisseurs) = limitée.<br>
+        • *** Commandités = IR / Commanditaires = IS.<br>
+        <br>
+        📅 Dernière mise à jour : Avril 2026 – Sources : GUCE RDC, OHADA.
+    </div>
+</div>
+</body>
+</html>

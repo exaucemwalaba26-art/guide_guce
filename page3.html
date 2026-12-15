@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents nécessaires - Créer son entreprise en RDC</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f4f8; padding: 20px; }
+        .container { max-width: 1200px; margin: auto; background: white; border-radius: 24px; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        nav { background: #1e3a5f; border-radius: 50px; padding: 12px 20px; margin-bottom: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; padding: 8px 18px; border-radius: 30px; transition: background 0.2s; }
+        nav a:hover { background: #e67e22; }
+        h1 { font-size: 1.8rem; color: #0066b2; border-left: 5px solid #e67e22; padding-left: 15px; margin-bottom: 10px; }
+        .intro { margin-bottom: 25px; color: #2c3e50; font-size: 1rem; }
+        
+        /* Cartes de documents */
+        .doc-section {
+            margin-bottom: 35px;
+        }
+        .doc-section h2 {
+            background: #1e3a5f;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+        .doc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .doc-card {
+            background: #f9fafb;
+            border-radius: 16px;
+            padding: 20px;
+            border-left: 6px solid #e67e22;
+            transition: transform 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .doc-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+        }
+        .doc-card h3 {
+            color: #0066b2;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .doc-card p {
+            color: #2c3e50;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        .doc-card .note {
+            background: #eef2ff;
+            padding: 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+            color: #1e3a5f;
+        }
+        
+        .badge-obligatoire {
+            background: #dc2626;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            display: inline-block;
+        }
+        .badge-optionnel {
+            background: #10b981;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            display: inline-block;
+        }
+        
+        .alert-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .tip-box {
+            background: #eef2ff;
+            border-left: 5px solid #2c6e9e;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .footer-note {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+            color: #5b6e8c;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1rem;
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+            nav a { padding: 6px 12px; font-size: 0.8rem; }
+            .doc-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="page2.html">📊 Statuts</a>
+        <a href="page3.html">📋 Documents</a>
+        <a href="page4.html">🚀 Démarches</a>
+        <a href="page5.html">❓ FAQ</a>
+    </nav>
+    
+    <h1>📋 Documents à fournir au GUCE</h1>
+    <div class="intro">
+        <p>Avant de vous rendre au Guichet Unique, assurez-vous d'avoir <strong>tous les documents</strong> listés ci-dessous. Un dossier incomplet sera refusé. Préparez <strong>2 copies</strong> de chaque document (une pour le GUCE, une pour vous).</p>
+    </div>
+    
+    <!-- SECTION 1 : POUR TOUS (quel que soit le statut) -->
+    <div class="doc-section">
+        <h2>📌 Documents communs à tous</h2>
+        <div class="doc-grid">
+            <div class="doc-card">
+                <h3>📄 Lettre de demande</h3>
+                <p>Adressée au <strong>Directeur Général du GUCE</strong>. Rédigée sur papier libre, signée et datée.</p>
+                <div class="note">✏️ Exemple : "Je soussigné [votre nom], demande l'immatriculation de mon entreprise..."</div>
+            </div>
+            <div class="doc-card">
+                <h3>🆔 Pièce d'identité</h3>
+                <p>Carte d'identité, passeport ou <strong>carte d'électeur</strong> en cours de validité.</p>
+                <div class="note">📌 Pour les sociétés : fournir la pièce d'identité de chaque associé et du dirigeant.</div>
+            </div>
+            <div class="doc-card">
+                <h3>📜 Extrait de casier judiciaire</h3>
+                <p>Datant de <strong>moins de 75 jours</strong>. Ou attestation sur l'honneur si vous ne pouvez pas l'obtenir à temps.</p>
+                <div class="note">⚠️ Le casier judiciaire est obligatoire pour le fondateur (EI) ou le dirigeant (société).</div>
+            </div>
+            <div class="doc-card">
+                <h3>🏠 Justificatif de domicile personnel</h3>
+                <p>Facture SNEL, REGIDESO, quittance de loyer, ou attestation de résidence.</p>
+                <div class="note">📌 Doit être récent (moins de 3 mois).</div>
+            </div>
+            <div class="doc-card">
+                <h3>🏢 Justificatif du siège social</h3>
+                <p>Contrat de bail, titre de propriété, ou attestation de domiciliation.</p>
+                <div class="note">📍 L'adresse du siège social doit être une adresse physique en RDC.</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SECTION 2 : POUR LES SOCIÉTÉS -->
+    <div class="doc-section">
+        <h2>🏢 Documents supplémentaires pour les SOCIÉTÉS</h2>
+        <div class="doc-grid">
+            <div class="doc-card">
+                <h3>📑 Statuts <span class="badge-obligatoire">Obligatoire</span></h3>
+                <p><strong>4 exemplaires originaux</strong> + version électronique (clé USB ou CD).</p>
+                <div class="note">💰 Coût : 70 USD (sous seing privé) ou 80 USD (notarié).</div>
+            </div>
+            <div class="doc-card">
+                <h3>🏦 Attestation de dépôt des fonds <span class="badge-obligatoire">Obligatoire</span></h3>
+                <p>Délivrée par une <strong>banque</strong> ou <strong>institution de microfinance</strong> agréée.</p>
+                <div class="note">💰 Capital minimum : SA = 20 000 USD / Autres = aucun minimum.</div>
+            </div>
+            <div class="doc-card">
+                <h3>📝 Déclaration de souscription et de versement</h3>
+                <p>Document attestant que les associés ont bien souscrit et versé leur part du capital.</p>
+                <div class="note">✏️ À signer par tous les associés.</div>
+            </div>
+            <div class="doc-card">
+                <h3>✍️ Spécimen de signature</h3>
+                <p>Signature du <strong>représentant légal</strong> (gérant, président, etc.) sur papier libre.</p>
+                <div class="note">📌 Permet à la banque et à l'administration d'identifier le signataire autorisé.</div>
+            </div>
+            <div class="doc-card">
+                <h3>📋 Liste des associés et dirigeants</h3>
+                <p>Nom, prénom, adresse, fonction de chaque associé et dirigeant.</p>
+                <div class="note">🔎 Pour la SA : également la composition du conseil d'administration.</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SECTION 3 : POUR L'EI (ENTREPRISE INDIVIDUELLE) -->
+    <div class="doc-section">
+        <h2>👤 Documents pour l'ENTREPRISE INDIVIDUELLE (EI)</h2>
+        <div class="doc-grid">
+            <div class="doc-card">
+                <h3>📄 C'est plus simple !</h3>
+                <p>Pour l'EI, vous n'avez <strong>pas besoin</strong> de statuts, ni de capital social, ni de spécimen de signature.</p>
+                <div class="note">💰 Frais GUCE : <strong>30 USD</strong> seulement.</div>
+            </div>
+            <div class="doc-card">
+                <h3>📋 Récapitulatif EI</h3>
+                <p>Documents requis :</p>
+                <ul style="margin-left: 20px; margin-top: 8px;">
+                    <li>✓ Lettre de demande</li>
+                    <li>✓ Pièce d'identité</li>
+                    <li>✓ Extrait de casier judiciaire</li>
+                    <li>✓ Justificatif de domicile</li>
+                    <li>✓ Justificatif du siège social</li>
+                    <li>✓ Preuve de paiement (30 USD)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SECTION 4 : POUR LES ÉTRANGERS -->
+    <div class="doc-section">
+        <h2>🌍 Documents supplémentaires pour les ÉTRANGERS</h2>
+        <div class="doc-grid">
+            <div class="doc-card">
+                <h3>🛂 Titre de séjour ou visa</h3>
+                <p>En cours de validité, autorisant l'exercice d'une activité commerciale.</p>
+                <div class="note">⚠️ Sans titre de séjour valide, l'immatriculation sera refusée.</div>
+            </div>
+            <div class="doc-card">
+                <h3>📘 Passeport</h3>
+                <p>En cours de validité, avec les pages d'entrée/sortie.</p>
+                <div class="note">📌 Fournir une copie de la page d'identité et du visa.</div>
+            </div>
+            <div class="doc-card">
+                <h3>📋 Attestation d'inscription au registre des étrangers</h3>
+                <p>Si exigée par les autorités congolaises.</p>
+                <div class="note">🔎 Renseignez-vous auprès de la Direction Générale de Migration (DGM).</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- CONSEILS PRATIQUES -->
+    <div class="tip-box">
+        <h3>💡 Astuces pratiques</h3>
+        <p>✔ <strong>Photocopies :</strong> Faites <strong>2 copies</strong> de chaque document (une pour le GUCE, une pour vous).</p>
+        <p>✔ <strong>Format :</strong> Documents en <strong>format A4</strong>, lisibles, sans rature, en bon état.</p>
+        <p>✔ <strong>Délai :</strong> Le casier judiciaire est valable <strong>75 jours</strong>. Ne le faites pas trop tôt.</p>
+        <p>✔ <strong>Siège social à domicile :</strong> Fournissez une <strong>quittance de loyer</strong> ou une <strong>attestation d'hébergement</strong> à votre nom.</p>
+        <p>✔ <strong>Classement :</strong> Utilisez une chemise ou un classeur pour présenter un dossier propre et organisé.</p>
+    </div>
+    
+    <!-- ALERTE IMPORTANTE -->
+    <div class="alert-box">
+        <h3>⚠️ Attention !</h3>
+        <p>Les documents doivent être en <strong>français</strong> ou traduits par un traducteur assermenté. Les copies doivent être <strong>lisibles</strong> (pas de photos floues).</p>
+        <p style="margin-top: 10px;">📅 <strong>Vérifiez les dates :</strong> les justificatifs de domicile et les casiers judiciaires ont une durée de validité limitée.</p>
+    </div>
+    
+    <div class="footer-note">
+        📅 Dernière mise à jour : Avril 2026 – Sources : GUCE RDC, OHADA.<br>
+        💡 Pour toute question sur les documents, contactez le GUCE au +243 822 284 008 ou visitez <a href="https://guichetunique.cd" target="_blank">guichetunique.cd</a>.
+    </div>
+</div>
+</body>
+</html>

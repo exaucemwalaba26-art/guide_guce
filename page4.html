@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démarches au GUCE - Créer son entreprise en RDC</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f4f8; padding: 20px; }
+        .container { max-width: 1200px; margin: auto; background: white; border-radius: 24px; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        nav { background: #1e3a5f; border-radius: 50px; padding: 12px 20px; margin-bottom: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; padding: 8px 18px; border-radius: 30px; transition: background 0.2s; }
+        nav a:hover { background: #e67e22; }
+        h1 { font-size: 1.8rem; color: #0066b2; border-left: 5px solid #e67e22; padding-left: 15px; margin-bottom: 10px; }
+        .intro { margin-bottom: 25px; color: #2c3e50; font-size: 1rem; }
+        
+        /* Étapes */
+        .step {
+            background: #f9fafb;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s;
+        }
+        .step:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .step-header {
+            background: #1e3a5f;
+            color: white;
+            padding: 15px 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .step-header span {
+            background: #e67e22;
+            padding: 5px 12px;
+            border-radius: 30px;
+            margin-right: 12px;
+            font-size: 0.9rem;
+        }
+        .step-content {
+            padding: 20px;
+        }
+        .step-content p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .step-content ul, .step-content ol {
+            margin-left: 25px;
+            margin-bottom: 10px;
+        }
+        .step-content li {
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+        
+        /* Adresses */
+        .address-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .address-card {
+            background: #eef2ff;
+            border-radius: 16px;
+            padding: 15px;
+            border-left: 4px solid #e67e22;
+        }
+        .address-card h4 {
+            color: #1e3a5f;
+            margin-bottom: 8px;
+        }
+        .address-card p {
+            font-size: 0.85rem;
+            color: #2c3e50;
+        }
+        
+        /* Alertes et conseils */
+        .info-box {
+            background: #eef2ff;
+            border-left: 5px solid #2c6e9e;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .warning-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .success-box {
+            background: #d1fae5;
+            border-left: 5px solid #10b981;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .footer-note {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+            color: #5b6e8c;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1rem;
+            text-align: center;
+        }
+        
+        @media (max-width: 640px) {
+            nav a { padding: 6px 12px; font-size: 0.8rem; }
+            .step-header { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="page2.html">📊 Statuts</a>
+        <a href="page3.html">📋 Documents</a>
+        <a href="page4.html">🚀 Démarches</a>
+        <a href="page5.html">❓ FAQ</a>
+    </nav>
+    
+    <h1>🚀 Démarches au Guichet Unique (GUCE)</h1>
+    <div class="intro">
+        <p>Le GUCE centralise toutes les formalités de création d'entreprise en RDC. Suivez ces <strong>6 étapes simples</strong> pour obtenir vos documents officiels en un seul endroit.</p>
+    </div>
+    
+    <!-- ÉTAPE 1 -->
+    <div class="step">
+        <div class="step-header">
+            <span>Étape 1</span> 📁 Préparer votre dossier
+        </div>
+        <div class="step-content">
+            <p>Rassemblez tous les documents listés dans la <strong>Page 3</strong> selon votre statut (société ou EI).</p>
+            <ul>
+                <li>✔ Vérifiez que chaque document est <strong>lisible</strong> et en bon état.</li>
+                <li>✔ Faites <strong>2 copies</strong> de chaque document (une pour le GUCE, une pour vous).</li>
+                <li>✔ Vérifiez les <strong>dates de validité</strong> (casier judiciaire ≤ 75 jours, justificatifs récents).</li>
+                <li>✔ Classez les documents dans un <strong>dossier propre</strong> (chemise ou classeur).</li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- ÉTAPE 2 -->
+    <div class="step">
+        <div class="step-header">
+            <span>Étape 2</span> 💰 Déposer le capital (sociétés uniquement)
+        </div>
+        <div class="step-content">
+            <p>Cette étape ne concerne que les <strong>sociétés (SA, SARL, SAS, SNC, SCS)</strong>. L'Entreprise Individuelle (EI) n'a pas besoin de capital.</p>
+            <ul>
+                <li><strong>SA (Société Anonyme)</strong> : capital minimum de <strong>20 000 USD</strong>.</li>
+                <li><strong>SARL, SAS, SNC, SCS</strong> : <strong>pas de capital minimum</strong> (100 USD conseillé).</li>
+                <li>Ouvrez un <strong>compte bancaire bloqué</strong> au nom de la future société.</li>
+                <li>La banque vous délivre une <strong>attestation de dépôt des fonds</strong> → à joindre au dossier.</li>
+            </ul>
+            <div class="info-box" style="margin-top: 15px;">
+                💡 <strong>Conseil :</strong> Même si la loi n'impose pas de capital minimum pour la SARL, un petit capital (ex: 100 USD) donne plus de crédibilité à votre entreprise.
+            </div>
+        </div>
+    </div>
+    
+    <!-- ÉTAPE 3 -->
+    <div class="step">
+        <div class="step-header">
+            <span>Étape 3</span> 🏢 Se rendre au GUCE
+        </div>
+        <div class="step-content">
+            <p>Déposez votre dossier complet dans l'un des bureaux du GUCE. Voici les adresses officielles :</p>
+            
+            <div class="address-grid">
+                <div class="address-card">
+                    <h4>📍 Kinshasa</h4>
+                    <p>Avenue de la Science, N°482<br>Commune de la Gombe<br>(dans l'enceinte du Laboratoire de l'Office des Routes)</p>
+                </div>
+                <div class="address-card">
+                    <h4>📍 Lubumbashi</h4>
+                    <p>Bâtiment CNSS<br>Avenue Lumumba</p>
+                </div>
+                <div class="address-card">
+                    <h4>📍 Goma</h4>
+                    <p>14, Boulevard Kanyamuhanga<br>Quartier Les Volcans</p>
+                </div>
+                <div class="address-card">
+                    <h4>📍 Kisangani</h4>
+                    <p>Place du cinquantenaire<br>Immeuble ex UZB</p>
+                </div>
+            </div>
+            
+            <p><strong>Horaires :</strong> Lundi – Vendredi, de <strong>8h30 à 15h00</strong> (sans interruption).</p>
+            <p><strong>Contact :</strong> guce@guichetunique.cd | Tél : +243 822 284 008</p>
+            
+            <div class="warning-box" style="margin-top: 15px;">
+                ⚠️ <strong>Si votre ville n'a pas de GUCE :</strong> Adressez-vous au <strong>Greffe du Tribunal de Commerce</strong> (ou Tribunal de Grande Instance) qui joue le rôle de GUCE.
+            </div>
+        </div>
+    </div>
+    
+    <!-- ÉTAPE 4 -->
+    <div class="step">
+        <div class="step-header">
+            <span>Étape 4</span> 💵 Payer les frais d'immatriculation
+        </div>
+        <div class="step-content">
+            <p>Le paiement se fait sur place (espèces ou mobile money selon le guichet).</p>
+            <ul>
+                <li><strong>Entreprise Individuelle (EI)</strong> : <strong>30 USD</strong></li>
+                <li><strong>Société (statuts sous seing privé)</strong> : <strong>70 USD</strong></li>
+                <li><strong>Société (statuts notariés)</strong> : <strong>80 USD</strong></li>
+            </ul>
+            <p>✅ <strong>Conservez précieusement le reçu de paiement</strong> – il vous sera demandé pour récupérer vos documents.</p>
+        </div>
+    </div>
+    
+    <!-- ÉTAPE 5 -->
+    <div class="step">
+        <div class="step-header">
+            <span>Étape 5</span> ⏳ Attendre le traitement
+        </div>
+        <div class="step-content">
+            <p>Une fois votre dossier déposé, le GUCE le transmet aux différents services (Greffe, Impôts, Sécurité sociale, etc.).</p>
+            <ul>
+                <li><strong>Délai officiel :</strong> <strong>3 jours ouvrés</strong></li>
+                <li><strong>En pratique :</strong> compter <strong>2 à 3 semaines</strong> selon l'affluence</li>
+                <li>Vous pouvez suivre l'avancement de votre dossier en ligne sur <a href="https://guichetunique.cd" target="_blank">guichetunique.cd</a> (rubrique « Suivi dossier »)</li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- ÉTAPE 6 -->
+    <div class="step">
+        <div class="step-header">
+            <span>Étape 6</span> 📎 Récupérer vos documents officiels
+        </div>
+        <div class="step-content">
+            <p>À la fin du traitement, vous recevez <strong>en un seul lieu</strong> tous les documents nécessaires à l'existence légale de votre entreprise :</p>
+            <ul>
+                <li><strong>📄 RCCM</strong> – Registre de Commerce et du Crédit Mobilier (carte d'identité de l'entreprise)</li>
+                <li><strong>🔢 NIF</strong> – Numéro d'Identification Fiscale (pour les impôts)</li>
+                <li><strong>🔢 NINA</strong> – Numéro d'Identification Nationale</li>
+                <li><strong>🏥 CNSS</strong> – Caisse Nationale de Sécurité Sociale</li>
+                <li><strong>📚 INPP</strong> – Institut National de Préparation Professionnelle</li>
+                <li><strong>💼 ONEM</strong> – Office National de l'Emploi</li>
+            </ul>
+            <div class="success-box">
+                🎉 <strong>Félicitations !</strong> Votre entreprise est officiellement créée. Vous pouvez maintenant commencer à exercer votre activité.
+            </div>
+        </div>
+    </div>
+    
+    <!-- CONSEILS DE SÉCURITÉ -->
+    <div class="info-box">
+        <h3>💡 Conseils importants</h3>
+        <p>✔ <strong>Conservez votre reçu de paiement</strong> – il vous sera demandé pour récupérer vos documents.</p>
+        <p>✔ <strong>Méfiez-vous des arnaques</strong> : après votre immatriculation, vous recevrez peut-être des courriers ou appels proposant des services payants (faux registres, annuaires, etc.). <strong>Ignorez-les</strong> : ils n'ont aucun caractère officiel.</p>
+        <p>✔ <strong>Accompagnement gratuit</strong> : l'<strong>ANAPI</strong> (Agence Nationale pour la Promotion des Investissements) peut vous aider à monter votre dossier.</p>
+        <p>✔ <strong>Site officiel</strong> : toutes les informations sont sur <a href="https://guichetunique.cd" target="_blank">guichetunique.cd</a>.</p>
+    </div>
+    
+    <!-- RÉCAPITULATIF RAPIDE -->
+    <div class="warning-box">
+        <h3>📋 Récapitulatif en un coup d'œil</h3>
+        <p>📁 Étape 1 : Préparer les documents<br>
+        💰 Étape 2 : Déposer le capital (sociétés)<br>
+        🏢 Étape 3 : Aller au GUCE<br>
+        💵 Étape 4 : Payer (30-80 USD)<br>
+        ⏳ Étape 5 : Attendre 3 jours (officiel)<br>
+        📎 Étape 6 : Récupérer RCCM, NIF, NINA, CNSS, INPP, ONEM</p>
+    </div>
+    
+    <div class="footer-note">
+        📅 Dernière mise à jour : Avril 2026 – Sources : GUCE RDC, OHADA, ANAPI.<br>
+        💡 Pour toute question, contactez le GUCE : <strong>+243 822 284 008</strong> ou <strong>guce@guichetunique.cd</strong>
+    </div>
+</div>
+</body>
+</html>
